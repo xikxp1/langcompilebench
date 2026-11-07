@@ -1,0 +1,5 @@
+//! Does nothing: `cheby check` of this package fills a build cache with std's records.
+
+fn main() -> Nil {
+  Nil
+}
