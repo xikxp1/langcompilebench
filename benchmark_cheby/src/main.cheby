@@ -1,13 +1,6 @@
 import benchmark_cheby::a1
-import benchmark_cheby::a2
-import benchmark_cheby::a3
-import benchmark_cheby::a4
-import benchmark_cheby::a5
-import benchmark_cheby::a6
-import benchmark_cheby::a7
-import benchmark_cheby::a8
-import benchmark_cheby::a9
 import benchmark_cheby::a10
+import benchmark_cheby::a100
 import benchmark_cheby::a11
 import benchmark_cheby::a12
 import benchmark_cheby::a13
@@ -17,6 +10,7 @@ import benchmark_cheby::a16
 import benchmark_cheby::a17
 import benchmark_cheby::a18
 import benchmark_cheby::a19
+import benchmark_cheby::a2
 import benchmark_cheby::a20
 import benchmark_cheby::a21
 import benchmark_cheby::a22
@@ -27,6 +21,7 @@ import benchmark_cheby::a26
 import benchmark_cheby::a27
 import benchmark_cheby::a28
 import benchmark_cheby::a29
+import benchmark_cheby::a3
 import benchmark_cheby::a30
 import benchmark_cheby::a31
 import benchmark_cheby::a32
@@ -37,6 +32,7 @@ import benchmark_cheby::a36
 import benchmark_cheby::a37
 import benchmark_cheby::a38
 import benchmark_cheby::a39
+import benchmark_cheby::a4
 import benchmark_cheby::a40
 import benchmark_cheby::a41
 import benchmark_cheby::a42
@@ -47,6 +43,7 @@ import benchmark_cheby::a46
 import benchmark_cheby::a47
 import benchmark_cheby::a48
 import benchmark_cheby::a49
+import benchmark_cheby::a5
 import benchmark_cheby::a50
 import benchmark_cheby::a51
 import benchmark_cheby::a52
@@ -57,6 +54,7 @@ import benchmark_cheby::a56
 import benchmark_cheby::a57
 import benchmark_cheby::a58
 import benchmark_cheby::a59
+import benchmark_cheby::a6
 import benchmark_cheby::a60
 import benchmark_cheby::a61
 import benchmark_cheby::a62
@@ -67,6 +65,7 @@ import benchmark_cheby::a66
 import benchmark_cheby::a67
 import benchmark_cheby::a68
 import benchmark_cheby::a69
+import benchmark_cheby::a7
 import benchmark_cheby::a70
 import benchmark_cheby::a71
 import benchmark_cheby::a72
@@ -77,6 +76,7 @@ import benchmark_cheby::a76
 import benchmark_cheby::a77
 import benchmark_cheby::a78
 import benchmark_cheby::a79
+import benchmark_cheby::a8
 import benchmark_cheby::a80
 import benchmark_cheby::a81
 import benchmark_cheby::a82
@@ -87,6 +87,7 @@ import benchmark_cheby::a86
 import benchmark_cheby::a87
 import benchmark_cheby::a88
 import benchmark_cheby::a89
+import benchmark_cheby::a9
 import benchmark_cheby::a90
 import benchmark_cheby::a91
 import benchmark_cheby::a92
@@ -97,7 +98,6 @@ import benchmark_cheby::a96
 import benchmark_cheby::a97
 import benchmark_cheby::a98
 import benchmark_cheby::a99
-import benchmark_cheby::a100
 
 // Reach one function in every module: `cheby build` compiles only the
 // modules that `main` reaches, while the other languages compile them all.
